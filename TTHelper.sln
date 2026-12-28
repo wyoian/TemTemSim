@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2018
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TTHelper", "TTHelper\TTHelper.csproj", "{1907AB3A-CE19-40D7-A870-C4DEC496C6F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BreedingSim", "BreedingSim\BreedingSim.csproj", "{86F15ED4-757F-4FF5-B869-6C3F4141EF38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1907AB3A-CE19-40D7-A870-C4DEC496C6F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1907AB3A-CE19-40D7-A870-C4DEC496C6F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1907AB3A-CE19-40D7-A870-C4DEC496C6F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1907AB3A-CE19-40D7-A870-C4DEC496C6F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86F15ED4-757F-4FF5-B869-6C3F4141EF38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86F15ED4-757F-4FF5-B869-6C3F4141EF38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86F15ED4-757F-4FF5-B869-6C3F4141EF38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86F15ED4-757F-4FF5-B869-6C3F4141EF38}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87337C9D-7626-4996-857C-4F889DDE5D5C}
+	EndGlobalSection
+EndGlobal

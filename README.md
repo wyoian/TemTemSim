@@ -1,74 +1,43 @@
 # TemTemSimulator
 
-Battle sim for 2v2 Temtem fights. You give it your team and the enemies, it figures out what each of
-your tems should do this turn and tells you why.
+My old Temtem helper project, plus a modern version of the battle sim that you can run by itself.
 
-You can't see an enemy's real stats in game, just the species, level and health %. So it tries the
-stats the enemy could have and counts how often it lives. If a move 1 shots it every time, great, use
-that.
+## If you just want to run something
 
-This is the battle logic from a bigger personal project of mine. That one also had automation, which
-isn't in here.
-
-## Running it
-
-Needs the .NET 10 SDK.
+Go to [`modern`](modern). It's a working proof of concept of the battle logic, rewritten in .NET 10
+with tests and a console demo. Doesn't need the game, a UI or any setup.
 
 ```
+cd modern
 dotnet run --project src/TemTemSimulator.Cli
-dotnet test
 ```
 
-You get something like this:
+It plays out a few example fights and tells you why it picked each move. More about how it works in the
+[readme there](modern/README.md).
 
-```
-Turn 1: Saku L30 (Capture, 100 % health)
-  Momo: Double Edge on Saku
-    Why: Weakens Saku, which survives in 100 % of simulated cases.
-    Result: 34 damage, Saku has 66 % health left.
-  Yowlar: Clinch on Saku
-    Why: Weakens Saku, which survives in 100 % of simulated cases.
-    Result: 37 damage, Saku has 29 % health left.
-```
+## The original
 
-Tems and moves are in `sample-data.json` in the Cli folder. I saved the numbers in 2022 and 2023, so
-some are probably out of date.
+This is the WinForms app I worked on from 2020 to 2023. The core of it is simulating the moves you have
+against what you're fighting and picking the best turn.
 
-## How it picks moves
+- `TTHelper` is the main app. The battle logic is in `TemTem.cs`, `FightSimulationResult.cs` and
+  `HandleCurrentBattle` in `Form1.cs`. It also has the team editor and `DamageSim`, which charts dmg
+  against every hidden stat combo
+- `BreedingSim` is a small console app for working out breeding
 
-Killing both enemies:
-1. Can we always kill both? Do that.
-2. Can one tem always 1 shot something? Do that, and the other tem is free to hit the other enemy.
-3. Can we always kill one if we both hit it? Do that.
-4. Otherwise just do the most dmg.
+It's here to read more than to run. The code is how I left it, except `DiscordBot.cs` is a stand-in
+since the real one had private info in it. The game data, images and saved teams aren't included
+either, and it won't work without them.
 
-Capturing: get it under 40% health without killing it, then throw cards. It only uses moves the enemy
-lives through more than 80% of the time. If you're catching two, it also checks the catch rate and
-might try to sleep or trap one first.
+It does still build. Open `TTHelper.sln` in Visual Studio and restore the NuGet packages. It targets
+.NET Framework 4.6 and 4.5.2, so you might need to retarget it to something newer like 4.7.2.
 
-Both of those numbers can be changed in `PlannerSettings`.
+## What changed in the modern version
 
-## The hidden stats part
-
-Each stat has a hidden value (SV) from 0 to 50, and I assume they're all equally likely.
-
-If two moves both hit DEF, or both hit SPDEF, it's the same SV for both, so the dmg gets added up one
-SV at a time. If it's one of each, it has to check every combo.
-
-There's also `HiddenStatAnalysis`, which runs all 50 x 50 health/defense combos for a single move.
-
-## Stuff it doesn't do
-
-- Only looks at the current turn
-- No idea what the enemy will do to you. In the demo they just stand there
-- Doesn't use the dmg you did to narrow down the enemy's stats
-- No traits, gear, healing or self buffs
-- Moves that also hit your own tem only count the enemy
-
-Known bugs:
-- Catch rate can go a little over 100%, and it uses different health SVs for current and max health
-- Stamina can go over max
-- Alerted never wears off after sleep
-- When both tems attack, it can get the speed order wrong
+- Just the battle sim and turn planning, no UI
+- The decision rules came out of one huge method in `Form1.cs` into something you can test
+- Fixed some bugs that are still in the original, like cooldowns leaking between copies of a tem and
+  turns getting skipped when it picked a status move
+- Teams aren't saved, the demo just makes the ones it needs
 
 Not affiliated with Temtem or its devs.
