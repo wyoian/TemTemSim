@@ -1,0 +1,90 @@
+{
+  "moves": [
+    { "name": "Allergic Spread", "type": "Nature", "class": "Special", "power": 80, "staminaCost": 20, "target": "OtherTeamOrAlly", "cooldown": 1 },
+    { "name": "Beta Burst", "type": "Mental", "class": "Special", "power": 100, "staminaCost": 27 },
+    { "name": "Charge", "type": "Neutral", "class": "Physical", "power": 50, "staminaCost": 4, "priority": "High", "cooldown": 1 },
+    { "name": "Clinch", "type": "Neutral", "class": "Physical", "power": 90, "staminaCost": 15, "priority": "Low" },
+    { "name": "Cold Breeze", "type": "Wind", "class": "Special", "power": 51, "staminaCost": 14 },
+    { "name": "Cozy Net", "type": "Neutral", "class": "Status", "power": 0, "staminaCost": 25, "cooldown": 1, "primaryStatus": "Asleep", "primaryStatusTurns": 2, "secondaryStatus": "Trapped", "secondaryStatusTurns": 3 },
+    { "name": "Double Edge", "type": "Neutral", "class": "Special", "power": 84, "staminaCost": 12, "priority": "Low" },
+    { "name": "Embers", "type": "Fire", "class": "Physical", "power": 63, "staminaCost": 17, "target": "Single" },
+    { "name": "Fire Tornado", "type": "Fire", "class": "Special", "power": 145, "staminaCost": 26, "target": "Single", "cooldown": 2 },
+    { "name": "Goring", "type": "Neutral", "class": "Physical", "power": 95, "staminaCost": 20, "priority": "High", "cooldown": 1 },
+    { "name": "Head Charge", "type": "Melee", "class": "Physical", "power": 80, "staminaCost": 10, "priority": "Low", "cooldown": 1 },
+    { "name": "Hyperkinetic Strike", "type": "Wind", "class": "Special", "power": 65, "staminaCost": 28, "target": "Single", "priority": "High", "cooldown": 1 },
+    { "name": "Hypnosis", "type": "Mental", "class": "Status", "power": 0, "staminaCost": 20, "cooldown": 1, "primaryStatus": "Asleep", "primaryStatusTurns": 2 },
+    { "name": "Meteor Swarm", "type": "Fire", "class": "Physical", "power": 85, "staminaCost": 29, "target": "OtherTeamOrAlly", "priority": "Low", "cooldown": 1 },
+    { "name": "Nibble", "type": "Neutral", "class": "Physical", "power": 37, "staminaCost": 7 },
+    { "name": "Oshi-Dashi", "type": "Melee", "class": "Physical", "power": 142, "staminaCost": 33, "cooldown": 1 },
+    { "name": "Plague", "type": "Nature", "class": "Special", "power": 85, "staminaCost": 31, "priority": "High" },
+    { "name": "Savage Suplex", "type": "Neutral", "class": "Physical", "power": 130, "staminaCost": 29, "cooldown": 1 },
+    { "name": "Scratch", "type": "Neutral", "class": "Physical", "power": 20, "staminaCost": 4 },
+    { "name": "Sharp Leaf", "type": "Nature", "class": "Physical", "power": 50, "staminaCost": 7 },
+    { "name": "Stone Ball", "type": "Earth", "class": "Physical", "power": 120, "staminaCost": 34, "target": "Single", "priority": "Low" },
+    { "name": "Thunder Strike", "type": "Electric", "class": "Special", "power": 107, "staminaCost": 26, "target": "Single" },
+    { "name": "Toxic Plume", "type": "Toxic", "class": "Special", "power": 60, "staminaCost": 23, "target": "OtherTeamOrAlly", "cooldown": 2 },
+    { "name": "Undermine", "type": "Neutral", "class": "Special", "power": 125, "staminaCost": 28, "cooldown": 1 },
+    { "name": "Unseen Blow", "type": "Neutral", "class": "Special", "power": 110, "staminaCost": 26 },
+    { "name": "Urushiol", "type": "Toxic", "class": "Physical", "power": 41, "staminaCost": 8 },
+    { "name": "Wind Blade", "type": "Wind", "class": "Special", "power": 67, "staminaCost": 9 },
+    { "name": "Wind Burst", "type": "Wind", "class": "Special", "power": 80, "staminaCost": 14, "target": "Single" }
+  ],
+  "creatures": [
+    {
+      "species": {
+        "name": "Rhoulder", "primaryType": "Neutral", "secondaryType": "Earth", "catchRate": 80,
+        "baseStats": { "health": 90, "stamina": 51, "speed": 42, "attack": 79, "defense": 91, "specialAttack": 22, "specialDefense": 65 }
+      },
+      "moves": [ "Stone Ball", "Charge", "Goring" ]
+    },
+    {
+      "species": {
+        "name": "Saku", "primaryType": "Nature", "secondaryType": "Wind", "catchRate": 140,
+        "baseStats": { "health": 82, "stamina": 68, "speed": 40, "attack": 66, "defense": 62, "specialAttack": 40, "specialDefense": 70 }
+      },
+      "moves": [ "Sharp Leaf", "Wind Burst", "Urushiol", "Allergic Spread" ]
+    },
+    {
+      "species": {
+        "name": "Scaravolt", "primaryType": "Electric", "secondaryType": "Fire", "catchRate": 100,
+        "baseStats": { "health": 89, "stamina": 52, "speed": 44, "attack": 57, "defense": 65, "specialAttack": 62, "specialDefense": 77 }
+      },
+      "moves": [ "Embers", "Meteor Swarm", "Fire Tornado", "Thunder Strike" ]
+    },
+    {
+      "species": {
+        "name": "Momo", "primaryType": "Neutral", "secondaryType": null, "catchRate": 98,
+        "baseStats": { "health": 75, "stamina": 64, "speed": 89, "attack": 46, "defense": 49, "specialAttack": 79, "specialDefense": 75 }
+      },
+      "moves": [ "Nibble", "Double Edge", "Head Charge", "Undermine" ]
+    },
+    {
+      "species": {
+        "name": "Volarend", "primaryType": "Toxic", "secondaryType": "Wind", "catchRate": 98,
+        "baseStats": { "health": 60, "stamina": 42, "speed": 74, "attack": 51, "defense": 55, "specialAttack": 68, "specialDefense": 96 }
+      },
+      "moves": [ "Hyperkinetic Strike", "Wind Blade", "Toxic Plume", "Cold Breeze" ]
+    },
+    {
+      "species": {
+        "name": "Yowlar", "primaryType": "Neutral", "secondaryType": null, "catchRate": 90,
+        "baseStats": { "health": 81, "stamina": 71, "speed": 40, "attack": 80, "defense": 82, "specialAttack": 50, "specialDefense": 70 }
+      },
+      "moves": [ "Clinch", "Savage Suplex", "Oshi-Dashi" ]
+    },
+    {
+      "species": {
+        "name": "Kinu", "primaryType": "Nature", "secondaryType": "Mental", "catchRate": 40,
+        "baseStats": { "health": 47, "stamina": 74, "speed": 74, "attack": 53, "defense": 41, "specialAttack": 69, "specialDefense": 96 }
+      },
+      "moves": [ "Scratch", "Hypnosis", "Beta Burst" ]
+    },
+    {
+      "species": {
+        "name": "Arachnyte", "primaryType": "Neutral", "secondaryType": "Digital", "catchRate": 89,
+        "baseStats": { "health": 71, "stamina": 55, "speed": 42, "attack": 64, "defense": 55, "specialAttack": 79, "specialDefense": 74 }
+      },
+      "moves": [ "Cozy Net", "Plague", "Unseen Blow", "Nibble" ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TemTemSimulator.Core/TemTemSimulator.Core.csproj" />
+    <Project Path="src/TemTemSimulator.Cli/TemTemSimulator.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TemTemSimulator.Tests/TemTemSimulator.Tests.csproj" />
+  </Folder>
+</Solution>
